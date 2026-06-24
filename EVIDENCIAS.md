@@ -187,11 +187,13 @@ tiempo_ms 350, limite_ms 500 y tiene_token true.
 > `Ran <tool> - qaLabMcp (MCP Server)` y el resultado devuelto. El panel Output
 > "MCP: qaLabMcp" registra cada `CallToolRequest`.
 
-- [x] Servidor arrancado en VS Code: log `Discovered 7 tools`
-- [x] A) validar_cliente -> cliente_valido: true
-- [x] B) generar_caso_prueba -> TC-POST-API-LOGIN
-- [x] C) calcular_percentil_simple -> 430.0
-- [x] Reto 1) clasificar_error_http -> Error del servidor
-- [x] Reto 2) evaluar_sla -> cumple, 20 ms
-- [x] Reto 3) validar_respuesta_api -> valido
-- [x] Reto 4) buscar_cliente -> Ana Torres
+Las imagenes estan en la carpeta [evidencias/](evidencias/) (ver su README).
+
+- [x] Servidor en VS Code: `Discovered 7 tools` — `evidencias/01_servidor_discovered_7_tools.jpg`
+- [x] A) validar_cliente -> cliente_valido: true — `evidencias/02_validar_cliente.jpg`
+- [x] B) generar_caso_prueba -> TC-POST-API-LOGIN — `evidencias/03_generar_caso_prueba.jpg`
+- [x] C) calcular_percentil_simple -> 430.0 — `evidencias/04_calcular_percentil_simple.jpg`
+- [x] Reto 1) clasificar_error_http -> Error del servidor — `evidencias/05_reto1_clasificar_error_http.jpg`
+- [x] Reto 2) evaluar_sla -> cumple, 20 ms — `evidencias/06_reto2_evaluar_sla.jpg`
+- [x] Reto 3) validar_respuesta_api -> valido — `evidencias/07_reto3_validar_respuesta_api.jpg`
+- [x] Reto 4) buscar_cliente -> Ana Torres — `evidencias/08_reto4_buscar_cliente.jpg`
