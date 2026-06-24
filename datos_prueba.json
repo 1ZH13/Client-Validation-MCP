@@ -1,0 +1,22 @@
+{
+  "clientes": [
+    {
+      "cip": "12345",
+      "nombre": "Ana Torres",
+      "telefono": "66778899",
+      "email": "ana.torres@demo.com"
+    },
+    {
+      "cip": "67890",
+      "nombre": "Luis Ramirez",
+      "telefono": "65554433",
+      "email": "luis.ramirez@demo.com"
+    },
+    {
+      "cip": "24680",
+      "nombre": "Maria Fernandez",
+      "telefono": "61112233",
+      "email": "maria.fernandez@demo.com"
+    }
+  ]
+}
